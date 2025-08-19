@@ -1,12 +1,12 @@
 
-# `getmedia`
+# `taku-media`
 
 A `sh` script to gather media files (ie. from your `~/Downloads`) for organization.
 
 ## Usage:
 
-`$0 [--from <source_directory>] [--to <destination_directory>] [-a] [-i] [-v] [-r]`
-
+`$0 [--from <source_directory>] [--to <destination_directory>] [-a] [-i] [-v] [           ]`
+                  
 ## Options: 
 
 ### `--from <dir>`
